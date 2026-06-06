@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1",
+    "title": "宜蘭礁溪溫泉放鬆之旅",
+    "date": "2026-05-20",
+    "location": "宜蘭縣礁溪鄉",
+    "category": "住宿",
+    "rating": 5,
+    "content": "體驗了超舒服的溫泉飯店，晚餐的櫻桃鴨非常好吃，推薦大家來放鬆！",
+    "imageUrl": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&auto=format&fit=crop",
+    "createdAt": "2026-05-20T12:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "台南國華街美食大掃街",
+    "date": "2026-05-28",
+    "location": "台南市中西區",
+    "category": "美食",
+    "rating": 4,
+    "content": "吃了牛肉湯、碗粿、牛肉羹，還有最愛的蜷尾家冰淇淋！胃容量完全不夠用。",
+    "imageUrl": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800&auto=format&fit=crop",
+    "createdAt": "2026-05-28T14:30:00.000Z"
+  },
+  {
+    "id": "3",
+    "title": "花蓮太魯閣壯麗峽谷一日遊",
+    "date": "2026-06-02",
+    "location": "花蓮縣秀林鄉",
+    "category": "景點",
+    "rating": 5,
+    "content": "大自然的鬼斧神工真的太震撼了！走在燕子口步道上，看著立霧溪切割出來的峽谷，感受無比深刻。極力推薦！",
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&auto=format&fit=crop",
+    "createdAt": "2026-06-02T09:15:00.000Z"
+  },
+  {
+    "id": "1780712753721",
+    "title": "45",
+    "date": "2026-06-06",
+    "location": "52",
+    "category": "景點",
+    "rating": 5,
+    "content": "4201",
+    "imageUrl": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&auto=format&fit=crop",
+    "createdAt": "2026-06-06T02:25:53.721Z"
+  },
+  {
+    "id": "1780714632177",
+    "title": "台北",
+    "date": "2026-06-04",
+    "location": "台北",
+    "category": "景點",
+    "rating": 5,
+    "content": "1232",
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&auto=format&fit=crop",
+    "createdAt": "2026-06-06T02:57:12.177Z"
+  }
+]
