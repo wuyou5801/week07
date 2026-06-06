@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ✈️ 我的旅遊足跡 | 個人專屬旅遊紀錄與回憶牆
 
-## Getting Started
+這是一個專門記錄旅遊回憶、美食體驗與住宿心得的個人旅遊紀錄平台。專為期末展示精心設計，採用極簡、典雅的**現代淺色主題 (Light Theme)** 與流暢的微互動動畫，打造出媲美 iOS 質感的高水準網頁介面。
 
-First, run the development server:
+---
+
+## 🌟 核心特色功能
+
+### 1. 📊 數據統計儀表板 (Stats Dashboard)
+- **總旅程次數**：即時計算並呈獻您探索世界的足跡次數。
+- **平均旅遊評價**：以精緻的黃金星星，量化所有回憶的綜合評分。
+- **最愛分類項目**：自動分析統計出您最常造訪的日記分類（景點、美食、住宿等）。
+- **最新探索日期**：為您鎖定最近一次出發的浪漫旅程。
+
+### 2. 🔍 智慧搜尋與多維度篩選系統
+- **關鍵字搜尋**：支援對旅遊標題、踩點地點、日記心得內容進行即時全文模糊搜尋。
+- **分類快速篩選**：直覺式標籤切換，秒速篩選出「景點 ⛰️」、「美食 🍜」、「住宿 🏨」或「其他 🏷️」類型。
+- **彈性排序機制**：支援「最新發布」、「評分由高到低」以及「評分由低到高」等多種排序選項。
+
+### 3. 🖼️ 精緻卡片式回憶牆
+- 懸浮時會向上平移並投射柔和漸變陰影的卡片微動畫 (`hover:-translate-y-1.5`)。
+- 內嵌毛玻璃質感的半透明分類標籤與星級評分。
+- 自動截斷過長文字（Line Clamp），保持排版始終整齊、美觀。
+
+### 4. 📝 互動式彈窗表單 (Modals)
+- **撰寫/編輯回憶**：簡潔美觀的表單，支援輸入標題、日期、地點、分類、評分與長篇心得。
+- **隨機封面生圖**：特別內建「隨機生圖」按鈕，可一鍵隨機從精選的 Unsplash 戶外美景清單中挑選適配封面。
+- **詳情閱讀模式**：點擊卡片會彈出精緻大圖詳情，並提供流暢滾動的內文閱讀區。
+
+### 5. 🔔 精巧動態 Toast 提示
+- 無論是新增成功、編輯暫存或刪除，都會在右上角浮現專屬設計的圓角 Toast 提示，並伴隨精美圖示。
+
+---
+
+## 🛠️ 技術棧 (Tech Stack)
+
+- **前端框架**：[Next.js 16 (App Router)](https://nextjs.org/) + [React 19](https://react.dev/)
+- **樣式工具**：[Tailwind CSS v4](https://tailwindcss.com/) (全響應式設計，完美適配手機與桌機)
+- **程式語言**：[TypeScript](https://www.typescriptlang.org/)
+- **資料儲存**：JSON 本地檔案持久化 (無須設定複雜資料庫，開箱即用)
+
+---
+
+## 📂 專案檔案結構
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+week7/
+├── app/
+│   ├── api/
+│   │   └── items/
+│   │       └── route.ts     # 後端 API 路由 (支援 GET 取得、POST 新增資料)
+│   ├── globals.css          # 全域 CSS 與 Tailwind v4 樣式主題配置
+│   ├── layout.tsx           # 全域 Layout 與 Geist 字型載入
+│   └── page.tsx             # 前端核心首頁 (包含儀表板、篩選與所有互動彈窗)
+├── data/
+│   └── data.json            # 旅遊紀錄資料庫 (JSON 格式)
+├── public/                  # 靜態資源與圖示
+├── package.json             # 專案套件依賴配置
+└── README.md                # 專案說明文件
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ⚡ 快速開始 (Getting Started)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 1. 安裝專案依賴
+在專案根目錄下執行以下指令安裝必要套件：
+```bash
+npm install
+```
 
-## Learn More
+### 2. 啟動本機開發伺服器
+```bash
+npm run dev
+```
+啟動後，使用瀏覽器打開 [http://localhost:3000](http://localhost:3000) (若 3000 埠口被占用，Next.js 會自動啟用 `3001` 或 `3002`，請依終端機顯示為準)。
 
-To learn more about Next.js, take a look at the following resources:
+### 3. 編譯與打包 (期末驗證)
+若要模擬生產環境編譯：
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📡 API 參考說明
 
-## Deploy on Vercel
+專案已內建 RESTful API，便於前後端資料同步：
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+* **取得所有旅遊紀錄**
+  * `GET /api/items`
+  * 回傳：`TravelJournal[]` 陣列
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* **新增旅遊紀錄**
+  * `POST /api/items`
+  * 請求格式：JSON
+  * 必要欄位：`title`, `date`, `location`, `category`, `content`
+
+*(註：為確保核心 API 結構的簡潔與穩定，編輯與刪除操作在前端採用高一致性的 State 暫存更新機制。)*
